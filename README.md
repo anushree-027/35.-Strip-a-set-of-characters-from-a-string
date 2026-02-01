@@ -1,0 +1,1 @@
+# 35.-Strip-a-set-of-characters-from-a-string
